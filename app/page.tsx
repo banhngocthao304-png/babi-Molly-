@@ -1,0 +1,45 @@
+import Link from "next/link"
+import { Modak as Monomakh } from "next/font/google"
+
+const monomakh = Monomakh({ subsets: ["latin"], weight: "400" })
+
+export default function ApologyPage() {
+  return (
+  <div
+    className={`min-h-screen bg-[#FFF5E4] flex flex-col items-center justify-center p-4 text-center ${monomakh.className}`}
+  >
+    <div className="w-full max-w-3xl px-4 md:px-6 space-y-4 md:space-y-6">
+      <p className="text-xl md:text-2xl text-[#FF9494] text-left">
+        Dear Molly,
+      </p>
+
+      <h1 className="text-xl md:text-2xl lg:text-3xl text-[#FF9494] leading-tight">
+        I&apos;m sorry it took me bit long to ask..
+      </h1>
+
+      <p className="text-2xl md:text-3xl lg:text-4xl text-[#FF9494] leading-relaxed">
+        But I wanted to make something special for u
+      </p>
+    </div>
+
+    <img
+      src="/snoopy1.gif"
+      alt="Snoopy"
+      className="my-8 w-[280px] md:w-[400px] rounded-2xl shadow-xl mx-auto"
+    />
+
+    <Link
+      href="/valentine-question"
+      className="bg-[#FF9494] text-white px-6 py-3 rounded-full text-lg md:text-xl hover:bg-[#FF7676] transition-colors duration-300 shadow-md hover:shadow-lg"
+    >
+      Next
+    </Link>
+
+    {/* 🎵 MUSIC */}
+    <audio autoPlay loop>
+      <source src="/iloveyousomuchbabi.mp3" type="audio/mpeg" />
+    </audio>
+
+  </div>
+)
+}
